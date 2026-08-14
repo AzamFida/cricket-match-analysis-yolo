@@ -1,0 +1,35 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Dataset frames
+frames/
+
+# Hard examples
+hard_examples/
+
+# YOLO generated results
+runs/
+
+# Videos
+videos/
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+# Model weights
+models/*.pt
+models/*.onnx
+
+# Streamlit
+.streamlit/
+
+# OS files
+.DS_Store
+Thumbs.db
