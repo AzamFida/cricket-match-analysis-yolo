@@ -1,35 +1,114 @@
-# Python cache
+# ==============================
+# Python
+# ==============================
+
 __pycache__/
 *.py[cod]
+*$py.class
+*.so
 
-# Virtual environment
+# ==============================
+# Virtual Environment
+# ==============================
+
 .venv/
 venv/
 env/
+ENV/
+env.bak/
+venv.bak/
 
-# Dataset frames
+# ==============================
+# Environment / Secrets
+# ==============================
+
+.env
+.envrc
+
+# ==============================
+# Dataset
+# ==============================
+
 frames/
-
-# Hard examples
 hard_examples/
+datasets/
+dataset/
+labels/
 
-# YOLO generated results
-runs/
-
+# ==============================
 # Videos
+# ==============================
+
 videos/
 *.mp4
 *.avi
 *.mov
 *.mkv
 
-# Model weights
+# ==============================
+# YOLO Generated Results
+# ==============================
+
+runs/
+
+# ==============================
+# Model Weights
+# ==============================
+
 models/*.pt
 models/*.onnx
 
+# ==============================
 # Streamlit
-.streamlit/
+# ==============================
 
-# OS files
+.streamlit/
+.streamlit/secrets.toml
+
+# ==============================
+# Jupyter
+# ==============================
+
+.ipynb_checkpoints/
+
+# ==============================
+# Testing / Coverage
+# ==============================
+
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+
+# ==============================
+# Build / Distribution
+# ==============================
+
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# ==============================
+# IDE
+# ==============================
+
+.vscode/
+.idea/
+
+# ==============================
+# OS
+# ==============================
+
 .DS_Store
 Thumbs.db
+
+# ==============================
+# Temporary
+# ==============================
+
+*.tmp
+*.temp
+tempCodeRunnerFile.py
